@@ -1,7 +1,4 @@
-NOTES APP
-
 Q1. FILES IN THE NOTES APP
-
 src/
   App.jsx
   Auth.jsx
@@ -12,9 +9,7 @@ src/
   useAuthStore.js
   useNotesStore.jsx
 
-
 Q2. PURPOSE OF THE FILES
-
 App.jsx
 Main component that displays the Notes App
 Auth.jsx
@@ -32,9 +27,7 @@ Authentication with zustand
 useNotesStore.jsx
 Manages the user's notes
 
-
 Q3. WHAT EACH FILE CONTAINS
-
 App.jsx
 Main application component
 Auth.jsx
@@ -54,7 +47,6 @@ Notes state management
 
 
 Q4. SYSTEM FLOW
-
 main.jsx renders the React application.
 The user signs up or signs in 
 Supabase verifies using mail verification
