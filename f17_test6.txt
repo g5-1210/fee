@@ -1,0 +1,65 @@
+NOTES APP
+
+Q1. FILES IN THE NOTES APP
+
+src/
+  App.jsx
+  Auth.jsx
+  index.css
+  main.jsx
+  Notes.jsx
+  supabaseClient.js
+  useAuthStore.js
+  useNotesStore.jsx
+
+
+Q2. PURPOSE OF THE FILES
+
+App.jsx
+Main component that displays the Notes App
+Auth.jsx
+Handles user signup and signin
+index.css
+Contains CSS styling
+main.jsx
+Entry point of the React application
+Notes.jsx
+Handles CRUD
+supabaseClient.js
+Connects to supabase
+useAuthStore.js
+Authentication with zustand
+useNotesStore.jsx
+Manages the user's notes
+
+
+Q3. WHAT EACH FILE CONTAINS
+
+App.jsx
+Main application component
+Auth.jsx
+Login and signup
+index.css
+CSS styling
+main.jsx
+Renders the app and routes
+Notes.jsx
+Notes component and CRUD operations
+supabaseClient.js
+Supabase connection
+useAuthStore.js
+Authentication and global state management
+useNotesStore.jsx
+Notes state management
+
+
+Q4. SYSTEM FLOW
+
+main.jsx renders the React application.
+The user signs up or signs in 
+Supabase verifies using mail verification
+After login, the Notes dashboard is displayed
+Users can perform CRUD operations
+Zustand manages the application state and communicates with Supabase
+Each user's notes are stored separately using their user ID
+On logout, the session ends and the user returns to the login page
