@@ -8,6 +8,7 @@ src/
   supabaseClient.js
   useAuthStore.js
   useNotesStore.jsx
+  Protected.jsx
 
 Q2. PURPOSE OF THE FILES
 App.jsx
@@ -18,6 +19,8 @@ index.css
 Contains CSS styling
 main.jsx
 Entry point of the React application
+Protected.jsx
+loads the dashboard only if user has an account
 Notes.jsx
 Handles CRUD
 supabaseClient.js
@@ -44,6 +47,8 @@ useAuthStore.js
 Authentication and global state management
 useNotesStore.jsx
 Notes state management
+Protected.jsx
+helps with authentication
 
 
 Q4. SYSTEM FLOW
